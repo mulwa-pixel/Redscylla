@@ -1,0 +1,2 @@
+# Redscylla
+Trading app
